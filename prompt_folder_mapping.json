@@ -1,0 +1,72 @@
+{
+  "50693661": {
+    "prompt": "catch all the yellow items!",
+    "correct_icons": [
+      "9.png"
+    ]
+  },
+  "89358170": {
+    "prompt": "catch all the food items!",
+    "correct_icons": [
+      "9.png",
+      "12.png"
+    ]
+  },
+  "51194479": {
+    "prompt": "catch everything you can wear",
+    "correct_icons": [
+      "28.png",
+      "16.png",
+      "20.png",
+      "6.png",
+      "3.png",
+      "1.png"
+    ]
+  },
+  "12420669": {
+    "prompt": "catch the item that doesn't belong",
+    "correct_icons": []
+  },
+  "59404456": {
+    "prompt": "catch items that need electricity",
+    "correct_icons": [
+      "1.png"
+    ]
+  },
+  "57951395": {
+    "prompt": "catch all the hot items",
+    "correct_icons": [
+      "5.png",
+      "3.png"
+    ]
+  },
+  "92410347": {
+    "prompt": "catch all the animal items!",
+    "correct_icons": [
+      "14.png",
+      "5.png",
+      "1.png"
+    ]
+  },
+  "90164257": {
+    "prompt": "catch all the cold items",
+    "correct_icons": [
+      "8.png",
+      "6.png"
+    ]
+  },
+  "31318281": {
+    "prompt": "catch all the round items!",
+    "correct_icons": [
+      "9.png",
+      "1.png"
+    ]
+  },
+  "05714683": {
+    "prompt": "catch all the hot items!",
+    "correct_icons": [
+      "6.png",
+      "3.png"
+    ]
+  }
+}
